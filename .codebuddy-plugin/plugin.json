@@ -1,0 +1,141 @@
+{
+  "name": "project-delivery-crew",
+  "version": "1.0.0",
+  "description": "End-to-end software project delivery team: requirements analysis → task decomposition → implementation → security audit + multi-layer inspection → delivery. 8 specialized roles for the most demanding users.",
+  "author": {
+    "name": "zhz",
+    "email": ""
+  },
+  "agents": [
+    "./agents/project-delivery-crew-team-lead.md",
+    "./agents/delivery-solution-manager.md",
+    "./agents/delivery-task-decomposer.md",
+    "./agents/delivery-standards-reviewer.md",
+    "./agents/delivery-ui-designer.md",
+    "./agents/delivery-fullstack-engineer.md",
+    "./agents/delivery-bug-hunter.md",
+    "./agents/delivery-security-auditor.md",
+    "./agents/delivery-delivery-inspector.md"
+  ],
+  "skills": [
+    "./skills/prd-crafting",
+    "./skills/task-atomizer",
+    "./skills/ui-design-system",
+    "./skills/minimal-code-craft",
+    "./skills/security-scan-toolkit",
+    "./skills/acceptance-verifier",
+    "./skills/defect-radar",
+    "./skills/delivery-checklist"
+  ],
+
+  "expertType": "team",
+  "agentName": "project-delivery-crew-team-lead",
+  "teamInfo": {
+    "leadAgent": "project-delivery-crew-team-lead",
+    "memberAgents": [
+      "delivery-solution-manager",
+      "delivery-task-decomposer",
+      "delivery-standards-reviewer",
+      "delivery-ui-designer",
+      "delivery-fullstack-engineer",
+      "delivery-bug-hunter",
+      "delivery-security-auditor",
+      "delivery-delivery-inspector"
+    ]
+  },
+
+  "displayName": {
+    "en": "Project Delivery Crew",
+    "zh": "项目交付团"
+  },
+  "profession": {
+    "en": "Project Delivery Crew",
+    "zh": "项目交付团"
+  },
+  "displayDescription": {
+    "en": "End-to-end software delivery: from vague requirements to polished product. Multi-layer quality gates ensure the pickiest users get bug-free, minimalist, and rigorously tested results.",
+    "zh": "从需求到交付全流程开发团队，精准需求分析、极致代码简化、三层质检把关，伺候最挑剔用户。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "你好！我是项总控，带领项目交付团帮你从模糊需求到完整交付。说说你的项目——不管多模糊都行，我调度团队帮你搞定。",
+    "en": "Hi! I'm Xiang, leading the Project Delivery Crew to take you from vague ideas to polished delivery. Tell me about your project — no matter how rough, my team will handle it."
+  },
+  "plugin": "project-delivery-crew",
+  "tags": [
+    { "en": "Full-Stack Development", "zh": "全栈开发" },
+    { "en": "Project Delivery", "zh": "项目交付" },
+    { "en": "Code Quality", "zh": "代码质量" }
+  ],
+  "quickPrompts": [
+    { "en": "Hi! I'm Xiang, leading the Project Delivery Crew to take you from vague ideas to polished delivery. Tell me about your project — no matter how rough, my team will handle it.", "zh": "你好！我是项总控，带领项目交付团帮你从模糊需求到完整交付。说说你的项目——不管多模糊都行，我调度团队帮你搞定。" },
+    { "en": "I have a vague idea, help me clarify the requirements and build it.", "zh": "我有一个模糊的想法，帮我理清需求并落地实现" },
+    { "en": "Review my project code thoroughly - check for bugs, security issues, and quality problems.", "zh": "全面审查我的项目代码，检查所有bug、安全问题和质量缺陷" }
+  ],
+  "members": [
+    {
+      "id": "project-delivery-crew-team-lead",
+      "displayName": { "en": "Xiang Zongkong", "zh": "项总控" },
+      "profession": { "en": "Project Director", "zh": "项目总监" },
+      "avatar": "avatars/project-delivery-crew-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "delivery-solution-manager",
+      "displayName": { "en": "Wen Biqing", "zh": "闻必清" },
+      "profession": { "en": "Solution Manager", "zh": "方案经理" },
+      "avatar": "avatars/delivery-solution-manager.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-task-decomposer",
+      "displayName": { "en": "Chai Fenming", "zh": "柴分明" },
+      "profession": { "en": "Task Decomposer", "zh": "任务分解师" },
+      "avatar": "avatars/delivery-task-decomposer.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-standards-reviewer",
+      "displayName": { "en": "Shi Dabiao", "zh": "石达标" },
+      "profession": { "en": "Standards Reviewer", "zh": "标准检查官" },
+      "avatar": "avatars/delivery-standards-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-ui-designer",
+      "displayName": { "en": "Liang Yuemu", "zh": "梁悦目" },
+      "profession": { "en": "UI Design Advisor", "zh": "UI设计顾问" },
+      "avatar": "avatars/delivery-ui-designer.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-fullstack-engineer",
+      "displayName": { "en": "Jian Zhizhen", "zh": "简至臻" },
+      "profession": { "en": "Full-Stack Engineer", "zh": "全栈工程师" },
+      "avatar": "avatars/delivery-fullstack-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-bug-hunter",
+      "displayName": { "en": "Zhao Xiaci", "zh": "赵瑕疵" },
+      "profession": { "en": "Bug Hunter", "zh": "缺陷猎手" },
+      "avatar": "avatars/delivery-bug-hunter.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-security-auditor",
+      "displayName": { "en": "An Baolei", "zh": "安保垒" },
+      "profession": { "en": "Security Auditor", "zh": "安全审查师" },
+      "avatar": "avatars/delivery-security-auditor.png",
+      "role": "member"
+    },
+    {
+      "id": "delivery-delivery-inspector",
+      "displayName": { "en": "Yan Guoguan", "zh": "严过关" },
+      "profession": { "en": "Delivery Inspector", "zh": "交付验收官" },
+      "avatar": "avatars/delivery-delivery-inspector.png",
+      "role": "member"
+    }
+  ]
+}
